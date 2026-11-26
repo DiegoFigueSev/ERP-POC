@@ -1,0 +1,18 @@
+[
+  {
+    "id": "usr-001",
+    "email": "demo@medimport.local",
+    "password": "demo123",
+    "name": "Ana Martínez",
+    "role": "Administrador",
+    "avatarInitials": "AM"
+  },
+  {
+    "id": "usr-002",
+    "email": "ventas@medimport.local",
+    "password": "ventas123",
+    "name": "Carlos Rivera",
+    "role": "Ventas",
+    "avatarInitials": "CR"
+  }
+]

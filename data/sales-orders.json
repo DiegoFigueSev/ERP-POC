@@ -1,0 +1,233 @@
+[
+  {
+    "id": "so-001",
+    "orderNumber": "VTE-2026-0001",
+    "customerId": "cus-001",
+    "customerName": "Hospital Universitario San Rafael",
+    "status": "entregada",
+    "paymentStatus": "pagada",
+    "issueDate": "2026-11-05",
+    "deliveryDate": "2026-11-08",
+    "items": [
+      {
+        "productId": "prd-001",
+        "sku": "EM-MSV-001",
+        "productName": "Monitor de signos vitales PM-9000",
+        "quantity": 2,
+        "unitPrice": 1250,
+        "discount": 0,
+        "subtotal": 2500.0
+      },
+      {
+        "productId": "prd-004",
+        "sku": "IN-GUA-004",
+        "productName": "Guantes de nitrilo talla M, caja x100",
+        "quantity": 30,
+        "unitPrice": 8.5,
+        "discount": 5,
+        "subtotal": 242.25
+      },
+      {
+        "productId": "prd-005",
+        "sku": "IN-JER-005",
+        "productName": "Jeringas estériles 5 ml, caja x100",
+        "quantity": 20,
+        "unitPrice": 6.2,
+        "discount": 0,
+        "subtotal": 124.0
+      }
+    ],
+    "subtotal": 2866.25,
+    "taxRate": 0.13,
+    "tax": 372.61,
+    "total": 3238.86,
+    "notes": "Entrega coordinada con almacén central.",
+    "createdAt": "2026-11-05T09:00:00.000Z",
+    "updatedAt": "2026-11-05T09:00:00.000Z"
+  },
+  {
+    "id": "so-002",
+    "orderNumber": "VTE-2026-0002",
+    "customerId": "cus-002",
+    "customerName": "Clínica Santa María",
+    "status": "confirmada",
+    "paymentStatus": "pendiente",
+    "issueDate": "2026-11-18",
+    "deliveryDate": "2026-11-29",
+    "items": [
+      {
+        "productId": "prd-003",
+        "sku": "EM-BI-003",
+        "productName": "Bomba de infusión volumétrica IF-300",
+        "quantity": 2,
+        "unitPrice": 1450,
+        "discount": 0,
+        "subtotal": 2900.0
+      },
+      {
+        "productId": "prd-009",
+        "sku": "EM-OXI-009",
+        "productName": "Oxímetro de pulso digital OX-100",
+        "quantity": 12,
+        "unitPrice": 32,
+        "discount": 0,
+        "subtotal": 384.0
+      }
+    ],
+    "subtotal": 3284.0,
+    "taxRate": 0.13,
+    "tax": 426.92,
+    "total": 3710.92,
+    "notes": "Cliente solicita entrega antes de fin de mes.",
+    "createdAt": "2026-11-18T09:00:00.000Z",
+    "updatedAt": "2026-11-18T09:00:00.000Z"
+  },
+  {
+    "id": "so-003",
+    "orderNumber": "VTE-2026-0003",
+    "customerId": "cus-004",
+    "customerName": "Distribuidora Salud Total",
+    "status": "enviada",
+    "paymentStatus": "parcial",
+    "issueDate": "2026-11-14",
+    "deliveryDate": "2026-11-25",
+    "items": [
+      {
+        "productId": "prd-006",
+        "sku": "IN-MAS-006",
+        "productName": "Mascarillas quirúrgicas triple capa, caja x50",
+        "quantity": 25,
+        "unitPrice": 4.75,
+        "discount": 0,
+        "subtotal": 118.75
+      },
+      {
+        "productId": "prd-011",
+        "sku": "IT-BIS-011",
+        "productName": "Bisturíes estériles N.° 15, caja x100",
+        "quantity": 8,
+        "unitPrice": 39,
+        "discount": 3,
+        "subtotal": 302.64
+      }
+    ],
+    "subtotal": 421.39,
+    "taxRate": 0.13,
+    "tax": 54.78,
+    "total": 476.17,
+    "notes": "Despacho parcial autorizado.",
+    "createdAt": "2026-11-14T09:00:00.000Z",
+    "updatedAt": "2026-11-14T09:00:00.000Z"
+  },
+  {
+    "id": "so-004",
+    "orderNumber": "VTE-2026-0004",
+    "customerId": "cus-003",
+    "customerName": "Laboratorio BioAndina",
+    "status": "borrador",
+    "paymentStatus": "pendiente",
+    "issueDate": "2026-11-24",
+    "deliveryDate": "",
+    "items": [
+      {
+        "productId": "prd-008",
+        "sku": "RP-SON-008",
+        "productName": "Sonda convex repuesto SonarPro",
+        "quantity": 1,
+        "unitPrice": 780,
+        "discount": 0,
+        "subtotal": 780.0
+      },
+      {
+        "productId": "prd-012",
+        "sku": "RP-LAM-012",
+        "productName": "Lámpara de repuesto para otoscopio",
+        "quantity": 4,
+        "unitPrice": 19.5,
+        "discount": 0,
+        "subtotal": 78.0
+      }
+    ],
+    "subtotal": 858.0,
+    "taxRate": 0.13,
+    "tax": 111.54,
+    "total": 969.54,
+    "notes": "Cotización convertida en pedido preliminar.",
+    "createdAt": "2026-11-24T09:00:00.000Z",
+    "updatedAt": "2026-11-24T09:00:00.000Z"
+  },
+  {
+    "id": "so-005",
+    "orderNumber": "VTE-2026-0005",
+    "customerId": "cus-005",
+    "customerName": "Centro Médico Los Olivos",
+    "status": "entregada",
+    "paymentStatus": "pagada",
+    "issueDate": "2026-10-16",
+    "deliveryDate": "2026-10-19",
+    "items": [
+      {
+        "productId": "prd-004",
+        "sku": "IN-GUA-004",
+        "productName": "Guantes de nitrilo talla M, caja x100",
+        "quantity": 18,
+        "unitPrice": 8.5,
+        "discount": 0,
+        "subtotal": 153.0
+      },
+      {
+        "productId": "prd-005",
+        "sku": "IN-JER-005",
+        "productName": "Jeringas estériles 5 ml, caja x100",
+        "quantity": 12,
+        "unitPrice": 6.2,
+        "discount": 0,
+        "subtotal": 74.4
+      },
+      {
+        "productId": "prd-006",
+        "sku": "IN-MAS-006",
+        "productName": "Mascarillas quirúrgicas triple capa, caja x50",
+        "quantity": 10,
+        "unitPrice": 4.75,
+        "discount": 0,
+        "subtotal": 47.5
+      }
+    ],
+    "subtotal": 274.9,
+    "taxRate": 0.13,
+    "tax": 35.74,
+    "total": 310.64,
+    "notes": "Reposición mensual de insumos.",
+    "createdAt": "2026-10-16T09:00:00.000Z",
+    "updatedAt": "2026-10-16T09:00:00.000Z"
+  },
+  {
+    "id": "so-006",
+    "orderNumber": "VTE-2026-0006",
+    "customerId": "cus-001",
+    "customerName": "Hospital Universitario San Rafael",
+    "status": "anulada",
+    "paymentStatus": "pendiente",
+    "issueDate": "2026-10-08",
+    "deliveryDate": "",
+    "items": [
+      {
+        "productId": "prd-007",
+        "sku": "EM-AUT-007",
+        "productName": "Autoclave horizontal 80 L",
+        "quantity": 1,
+        "unitPrice": 5200,
+        "discount": 0,
+        "subtotal": 5200.0
+      }
+    ],
+    "subtotal": 5200.0,
+    "taxRate": 0.13,
+    "tax": 676.0,
+    "total": 5876.0,
+    "notes": "Anulado por cambio de especificación técnica.",
+    "createdAt": "2026-10-08T09:00:00.000Z",
+    "updatedAt": "2026-10-08T09:00:00.000Z"
+  }
+]

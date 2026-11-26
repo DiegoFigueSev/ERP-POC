@@ -1,0 +1,74 @@
+[
+  {
+    "id": "mov-001",
+    "productId": "prd-004",
+    "sku": "IN-GUA-004",
+    "productName": "Guantes de nitrilo talla M, caja x100",
+    "type": "entrada",
+    "quantity": 80,
+    "reason": "Recepción de importación",
+    "reference": "IMP-2026-018",
+    "createdAt": "2026-10-28T09:20:00.000Z",
+    "user": "Ana Martínez"
+  },
+  {
+    "id": "mov-002",
+    "productId": "prd-004",
+    "sku": "IN-GUA-004",
+    "productName": "Guantes de nitrilo talla M, caja x100",
+    "type": "salida",
+    "quantity": 30,
+    "reason": "Venta VTE-2026-0001",
+    "reference": "VTE-2026-0001",
+    "createdAt": "2026-11-05T10:10:00.000Z",
+    "user": "Ana Martínez"
+  },
+  {
+    "id": "mov-003",
+    "productId": "prd-006",
+    "sku": "IN-MAS-006",
+    "productName": "Mascarillas quirúrgicas triple capa, caja x50",
+    "type": "salida",
+    "quantity": 25,
+    "reason": "Venta VTE-2026-0003",
+    "reference": "VTE-2026-0003",
+    "createdAt": "2026-11-14T15:40:00.000Z",
+    "user": "Carlos Rivera"
+  },
+  {
+    "id": "mov-004",
+    "productId": "prd-009",
+    "sku": "EM-OXI-009",
+    "productName": "Oxímetro de pulso digital OX-100",
+    "type": "salida",
+    "quantity": 10,
+    "reason": "Venta interna pendiente de reposición",
+    "reference": "AJ-118",
+    "createdAt": "2026-11-19T12:20:00.000Z",
+    "user": "Carlos Rivera"
+  },
+  {
+    "id": "mov-005",
+    "productId": "prd-001",
+    "sku": "EM-MSV-001",
+    "productName": "Monitor de signos vitales PM-9000",
+    "type": "entrada",
+    "quantity": 6,
+    "reason": "Compra internacional",
+    "reference": "IMP-2026-021",
+    "createdAt": "2026-11-02T11:00:00.000Z",
+    "user": "Ana Martínez"
+  },
+  {
+    "id": "mov-006",
+    "productId": "prd-008",
+    "sku": "RP-SON-008",
+    "productName": "Sonda convex repuesto SonarPro",
+    "type": "ajuste",
+    "quantity": 1,
+    "reason": "Ajuste por inventario físico",
+    "reference": "INV-FIS-041",
+    "createdAt": "2026-11-10T17:10:00.000Z",
+    "user": "Ana Martínez"
+  }
+]
